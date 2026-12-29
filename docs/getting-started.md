@@ -23,9 +23,17 @@ The Download page includes illustrated explanations of Windows installation prom
 
 The first-run assistant helps you choose app size, opacity, mouse interaction, an Earplugs shortcut and a position-update method. You can reopen it from **Settings > Position Updates > Get started**.
 
-For key-triggered reading, open The Isle’s Asset Location panel with Tab. If you changed that game key, select the matching key in the app. For automatic reading, keep the coordinate panel visible. Clipboard updates are available if you prefer copying coordinates yourself.
+**Live position updates are recommended – fastest and selected by default.** Once setup is complete, move your dinosaur in-game and your marker moves live on the minimap. You do not need to press Tab or copy coordinates for live updates.
 
-Follow [the position-update guide](position-updates.md) to set a reading area and capture your first location.
+If The Isle is already running and the app asks you to reopen it, close the game, let setup finish, then reopen it. This is normally a first-time setup step. Live updates do not need English OCR support or an administrator restart.
+
+You can change to clipboard updates, Tab-triggered reading or automatic screen reading at any time. The app starts reading-area setup when a screen-reading mode needs it. See [all four position-update methods](position-updates.md).
+
+<img src="../assets/live-setup.png" alt="First-time live position setup asking the player to close and reopen The Isle when needed" width="575">
+
+## If an update cannot start
+
+Use the full installer download option in the update window, or download the latest installer from **Account Portal > Download**. Close the app and install over the existing installation **without uninstalling first**. Follow any Windows permission request if needed; a canceled permission request can be retried.
 
 ## Play alone or with friends
 

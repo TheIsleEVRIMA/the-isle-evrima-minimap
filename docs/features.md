@@ -12,7 +12,9 @@ These layers are map references. They are not a live feed of every animal, resou
 
 **Map Settings** contains movement trails, Follow player and the map grid. A trail connects recently captured positions; its detail depends on how often you update your coordinates.
 
-Position-reading controls have their own **Position Updates** screen, including reading modes, your game key, reading-area setup and a quick guide.
+**Live position updates** are the default: once set up, your marker follows your movement in-game without pressing Tab or copying coordinates. The same live movement can be shared in private squads.
+
+**Settings > Position Updates** contains all four update methods, Get started and Quick guide. Clipboard, Tab-triggered reading and automatic screen reading remain optional alternatives. Reading-area setup starts when a screen-reading mode needs it; **Set up again** is under Reading Mode.
 
 ## Personal pins for Solo players
 

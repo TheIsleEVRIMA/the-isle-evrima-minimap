@@ -4,7 +4,7 @@
 
 ## Does the marker follow every movement automatically?
 
-The marker updates when the app receives new Asset Location coordinates. With key-triggered reading, press your game key to show the panel. With automatic reading, keep those coordinates visible. A hidden panel means there is no fresh screen-reading position to capture.
+Yes. **Live position updates** are enabled by default. Once set up, your marker moves live as you move in-game, without pressing Tab or copying coordinates. If the app requests a first-time game restart, close The Isle, let setup finish and reopen it. Clipboard, Tab-triggered and automatic screen reading remain optional alternatives.
 
 ## Can I see my friends on official servers?
 
@@ -12,11 +12,11 @@ Yes. Friends using active Squad access can join the same private squad and share
 
 ## Is Tab required?
 
-Tab is the default. If you changed the in-game key that opens the panel containing Asset Location, choose the matching key in **Settings > Position Updates**. Clipboard updates are another option.
+No. Live position updates follow movement without Tab. Tab is the default key only for the optional key-triggered screen-reading mode; if you use that mode and changed your game key, choose the matching key in **Settings > Position Updates**.
 
 ## Does it read game memory?
 
-No. Position updates use copied coordinates or a screen area you configure. The app does not inject into the game, read game memory or modify game files.
+No. The app does not inject into the game or read game memory. Live position updates and optional screen-reading/clipboard workflows are separate from reading game memory.
 
 ## Is the app free or open source?
 
@@ -24,7 +24,7 @@ TheIsleMinimap is a licensed, proprietary Windows application. This repository c
 
 ## Does everyone need to purchase separately?
 
-Squad Monthly and Squad Quarterly include four licenses, so one purchaser can invite three friends. Each friend needs their own free account and accepts their invitation on the Licenses page. Squad Lifetime and Solo Lifetime each include one license.
+Every Squad plan includes four licenses, so one purchaser can invite three friends. Each friend needs their own free account and accepts their invitation on the Licenses page. Squad Lifetime includes four lifetime licenses; Solo Lifetime includes one license.
 
 ## Does Solo Lifetime work completely offline?
 
@@ -37,3 +37,7 @@ Cancel from **Account Portal > Billing**. Cancellation stops the next renewal; a
 ## Where should I ask for help?
 
 Use [Discord](https://discord.gg/WfxM6aEuWw), the [tutorial](https://theisleminimap.com/tutorial/) or a [private account support ticket](https://theisleminimap.com/account/?action=tickets). Keep keys, private squad codes, passwords and payment information out of public posts.
+
+## What if the updater cannot start?
+
+Use the full installer option in the update window or **Account Portal > Download**. Install the latest version over the existing installation without uninstalling first. Follow Windows permission prompts when requested.

@@ -12,11 +12,11 @@ Use it on **Windows 11 & Windows 10 (64-bit)** while playing Gateway on official
 
 ## Current stable release
 
-**Version 1.7.26 · Released October 27, 2026**
+**Version 1.7.44 · Released December 29, 2026**
 
-**Fast, accurate coordinate reading.** Update your marker when you press your Asset Location key.
+**New live position updates.** Once set up, just play—your marker moves live as you move in-game, without pressing Tab or copying coordinates. Live updates work with Solo and private squads and are enabled by default.
 
-This release introduced Solo Settings and personal pins, alongside leaderless squads. Check the [full changelog](https://theisleminimap.com/changelog/) for release details and newer updates.
+Version 1.7.44 also improves update recovery, with clearer permission messages and a full installer option when an update cannot start. Check the [full changelog](https://theisleminimap.com/changelog/) for release details and newer updates.
 
 <img src="assets/gateway-minimap.jpg" alt="TheIsleMinimap Windows app showing the Gateway map and a captured player position" width="575">
 
@@ -50,11 +50,11 @@ All four licenses share the same expiry. Friends receive the remaining time when
 
 ## See your friends’ markers on Gateway
 
-Join the same private squad to see each other’s latest captured positions on the map. Squads support **up to four players**, with individual marker colors, optional names and a shared destination pin.
+Join the same private squad to see each other’s live positions on the map. Squads support **up to four players**, with individual marker colors, optional names and a shared destination pin.
 
-**For example:** your friend presses **Tab** to show Asset Location in The Isle. Their app reads the coordinates and shares the new position, updating their marker on your minimap while you are connected to the same squad.
+**For example:** your friend moves their dinosaur in-game, and their marker moves on your minimap while both apps are connected to the same squad with live updates enabled. Neither of you needs to press Tab or copy coordinates for normal live movement.
 
-Squad updates are shared in real time as new positions are captured. The marker shows the **latest captured position**, rather than continuously following movement while Asset Location is hidden. Tab is the default; players who changed their in-game key can choose the matching reading key in the app. Automatic reading and clipboard updates are also supported.
+Each player uses their own app and active Squad license. Connection interruptions can leave a last-known marker until fresh updates arrive. Optional clipboard, Tab-triggered and automatic screen reading remain available.
 
 [How position updates work](docs/position-updates.md) · [Private squads and sharing licenses](docs/private-squads.md)
 
@@ -63,11 +63,11 @@ Squad updates are shared in real time as new positions are captured. The marker 
 | Feature | What it does |
 | --- | --- |
 | Gateway map layers | Choose useful references such as location names, landmarks, water, mud, patrol zones, migration zones and other resource layers. |
-| Position updates | Read visible Asset Location coordinates when you press your game key, read them automatically while visible, or update through the clipboard. |
+| Position updates | Follow your movement live by default, or choose manual clipboard, Tab-triggered screen reading or automatic screen reading. |
 | Movement trail | Show the recent positions the app has captured. |
 | Follow player and map grid | Keep your marker in view and use an optional grid for reference. |
 | Solo Settings | Choose your marker color and place up to three personal colored pins. |
-| Private squads | Share the latest captured positions with up to three friends, choose names and colors, and use a shared destination pin. |
+| Private squads | Share live positions with up to three friends, choose names and colors, and use a shared destination pin. |
 | App appearance | Adjust size, opacity and mouse interaction to suit your setup. |
 | Quick Access | Choose shortcuts for the features you use most. |
 | Earplugs | Quickly reduce game audio using your chosen shortcut. |
@@ -82,7 +82,7 @@ Squad updates are shared in real time as new positions are captured. The marker 
 2. Choose a license, or accept a friend’s shared-license invitation on **Account Portal > Licenses**.
 3. Open **Account Portal > Download**, install the Windows app and activate your key.
 4. Follow **Get started** to choose your app preferences and position-update mode.
-5. Open Gateway in The Isle and capture your first Asset Location coordinates.
+5. If the app asks you to reopen The Isle for first-time setup, close the game, let setup finish and reopen it. Join Gateway and walk a little to check your live marker.
 
 [Installation and first position](docs/getting-started.md)
 
@@ -90,12 +90,12 @@ Squad updates are shared in real time as new positions are captured. The marker 
 
 | Plan | Included licenses | Billing |
 | --- | --- | --- |
-| Squad Monthly | **4** — one for you and three to share | €5 per month; cancel anytime |
-| Squad Quarterly | **4** — one for you and three to share | €10 every three months; cancel anytime |
-| Squad Lifetime | **1** | €50 one-time |
+| Squad Monthly | **4** — one for you and three to share | €2 per month; cancel anytime |
+| Squad Quarterly | **4** — one for you and three to share | €4 every three months; cancel anytime |
+| Squad Lifetime | **4** — one for you and three to share | €50 one-time |
 | Solo Lifetime | **1** | €10 one-time |
 
-Monthly and Quarterly subscribers invite friends from **Account Portal > Licenses**. Each friend accepts on their own account and uses their own key. Sharing a license does not automatically join someone to an in-app squad: join the same squad using its private code.
+Purchasers of any Squad plan invite friends from **Account Portal > Licenses**. Each friend accepts on their own account and uses their own key. Monthly and Quarterly sharing follows the paid period; Squad Lifetime includes four lifetime licenses with no recurring charge. Sharing a license does not automatically join someone to an in-app squad: join the same squad using its private code.
 
 Each license allows one active Windows installation at a time. Online activation and periodic license checks are required, including with Solo Lifetime. See [current pricing and terms](https://theisleminimap.com/pricing/) before purchasing.
 

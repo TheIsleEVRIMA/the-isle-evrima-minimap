@@ -2,43 +2,45 @@
 
 [Back to the project overview](../README.md)
 
-The map uses **Lat and Long from Asset Location**, shown in The Isle’s in-game panel. The app can read those visible coordinates or receive them through the clipboard. Altitude is ignored.
+## Live by default: just play
 
-## Choose your update method
+**Live position updates are recommended – fastest and enabled by default.** Once set up, your position marker moves live as you move your dinosaur in-game. You do not need to press Tab or copy coordinates. Live updates work with Solo and private squads.
 
-Open **Settings > Position Updates**.
+Open **Settings > Position Updates** to choose your method. If the app asks you to reopen The Isle for first-time setup, close the game, let setup finish, then reopen it and join Gateway. Walk a little to check the marker. Live mode does not need English OCR support or administrator access.
+
+<img src="../assets/live-position-updates.png" alt="Position Updates with Live position updates selected and recommended fastest" width="575">
+
+## Four update methods
 
 | Method | When your position changes |
 | --- | --- |
-| When I press Tab | Open Asset Location with your game key. The app reads the configured screen area after that key press. Tab is the default. |
-| Automatically | Keep Asset Location visible so the app can capture ongoing coordinate changes. |
-| Copy coordinates myself | Click Asset Location in the game to copy its coordinates, allowing the app to update through the clipboard. |
+| Live position updates — recommended, fastest | Your marker follows your movement in-game after setup, without Tab or copying coordinates. |
+| Clipboard — manual | Click the game's Asset Location coordinates to copy them. The minimap accepts a valid copied location without a separate paste. |
+| Tab Asset Location — manual | Press your assigned game key to show Asset Location. The app reads the visible coordinate area after the key press. |
+| Automatic screen reading | Keep Asset Location visible so the app can read coordinate changes from the configured area. |
 
-The two screen-reading modes are alternatives. You do not need to switch automatic reading on to use the key-triggered mode.
+You can change your choice whenever you prefer. Existing users are switched to live updates once after the update; later mode choices are retained. The screen-reading and clipboard alternatives remain available.
 
-<img src="../assets/position-updates.jpg" alt="Position Updates settings with game-key, automatic and clipboard choices" width="575">
+## Optional screen-reading setup
 
-## Set the reading area
+Selecting Tab-triggered or automatic screen reading starts reading-area setup if needed. Open The Isle's panel so **Asset Location**, **Lat** and **Long** are visible, choose **Find automatically**, review the preview and confirm the area. Keep the coordinate panel visible during capture. Use **Set up again** under Reading Mode if your game window, display scaling or resolution changes.
 
-1. Open The Isle’s panel so **Asset Location**, **Lat** and **Long** are visible.
-2. Start the reading-area setup and choose **Find automatically**.
-3. Check that the proposed area contains the heading and both coordinate lines, with room for changing digits.
-4. Confirm the area. Use the manual adjustment if needed.
+The optional **Game Key** controls are step 2. Tab is the default; choose the key that matches the game if you changed it. Follow the administrator-restart guidance for Tab reading when requested. English OCR support is only needed for screen-reading modes; Get started can help install it without changing your Windows display language.
 
-<img src="../assets/reading-area.png" alt="Reading-area confirmation showing the Asset Location heading and coordinate lines" width="720">
+<img src="../assets/position-update-options.png" alt="Optional game-key controls as step 2 and screen-reading permission controls" width="575">
 
-## What your friends see
+## What friends see
 
-In a connected private squad, new captured positions are shared with the other members. When your friend opens Asset Location with Tab and the app successfully reads a new position, their marker updates on your map.
+With live updates enabled, connected friends in the same private squad see your marker move as you move in-game. Each player needs their own running app, active Squad access and a working connection. An interruption can leave a last-known marker until fresh updates arrive. This does not reveal other players outside your squad.
 
-While the panel is hidden, the marker remains at its latest captured location. It does not imply your friend is still standing there. Update again when you need a fresh meeting point.
+For players choosing screen reading or the clipboard instead, shared markers follow the positions supplied by that selected method. A hidden Asset Location panel limits screen reading, not live position updates.
 
-## If a position does not change
+## If a live marker does not move
 
-- Check that Asset Location is visible and the selected reading mode is enabled.
-- If you changed the game’s panel key, choose the same key in Position Updates.
-- Recheck your reading area after changing the game window, display resolution or scaling.
-- Follow the administrator-permission guidance in Position Updates when required for your setup.
-- Try a clipboard update to check that coordinates can be placed on the map.
+- Check that Live position updates is selected and first-time setup is finished.
+- If the app asks you to close and reopen The Isle, complete that step.
+- Join Gateway and move your dinosaur; a stationary player can correctly have a stationary marker.
+- Check your own marker before diagnosing a friend's connection or squad membership.
+- Use **Get started**, **Quick guide** or private support if the issue continues.
 
-Use **Settings > Position Updates > Quick guide** or the [complete tutorial](https://theisleminimap.com/tutorial/) for more help.
+[Complete tutorial](https://theisleminimap.com/tutorial/) · [Private support](https://theisleminimap.com/account/?action=tickets)
