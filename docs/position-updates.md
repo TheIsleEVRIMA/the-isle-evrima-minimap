@@ -8,7 +8,11 @@
 
 Open **Settings > Position Updates** to choose your method. If the app asks you to reopen The Isle for first-time setup, close the game, let setup finish, then reopen it and join Gateway. Walk a little to check the marker. Live mode does not need English OCR support or administrator access.
 
-<img src="../assets/live-position-updates.png" alt="Position Updates with Live position updates selected and recommended fastest" width="575">
+<img src="https://theisleminimap.com/assets/app-1762/position-updates.png" alt="The four compact position-update choices with live mode selected and Show compass enabled — Medium app size" width="574">
+
+## Compass and setup controls
+
+The live compass is enabled by default and works only in live-update mode. Use **Show compass** on the Live position updates card to hide it. **Advanced options** holds Restore game settings and Get started / Continue setup. Restoring game settings turns live updates off and selects clipboard updates.
 
 ## Four update methods
 
@@ -23,11 +27,11 @@ You can change your choice whenever you prefer. Existing users are switched to l
 
 ## Optional screen-reading setup
 
-Selecting Tab-triggered or automatic screen reading starts reading-area setup if needed. Open The Isle's panel so **Asset Location**, **Lat** and **Long** are visible, choose **Find automatically**, review the preview and confirm the area. Keep the coordinate panel visible during capture. Use **Set up again** under Reading Mode if your game window, display scaling or resolution changes.
+Selecting Tab-triggered or automatic screen reading starts reading-area setup if needed. Open The Isle's panel so **Asset Location**, **Lat** and **Long** are visible, choose **Find automatically**, review the preview and confirm the area. Keep the coordinate panel visible during capture. Use **Set up reading area again** in the Screen Reading card if your game window, display scaling or resolution changes.
 
-The optional **Game Key** controls are step 2. Tab is the default; choose the key that matches the game if you changed it. Follow the administrator-restart guidance for Tab reading when requested. English OCR support is only needed for screen-reading modes; Get started can help install it without changing your Windows display language.
+The **Screen Reading** card contains your game-key and reading-area controls. Tab is the default; choose the key that matches the game if you changed it. Follow the administrator-restart guidance for Tab reading when requested. English OCR support is only needed for screen-reading modes; Get started can help install it without changing your Windows display language.
 
-<img src="../assets/position-update-options.png" alt="Optional game-key controls as step 2 and screen-reading permission controls" width="575">
+<img src="https://theisleminimap.com/assets/app-1762/position-tab-bottom.png" alt="Optional Screen Reading controls and Advanced options — Medium app size" width="574">
 
 ## What friends see
 

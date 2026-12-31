@@ -12,13 +12,13 @@ Use it on **Windows 11 & Windows 10 (64-bit)** while playing Gateway on official
 
 ## Current stable release
 
-**Version 1.7.44 · Released December 29, 2026**
+**Version 1.7.62 · Released December 31, 2026**
 
 **New live position updates.** Once set up, just play—your marker moves live as you move in-game, without pressing Tab or copying coordinates. Live updates work with Solo and private squads and are enabled by default.
 
-Version 1.7.44 also improves update recovery, with clearer permission messages and a full installer option when an update cannot start. Check the [full changelog](https://theisleminimap.com/changelog/) for release details and newer updates.
+Version 1.7.62 adds a live compass and Find me, smoother live marker movement and trails, marker-size and pulse controls, and five locally named Solo pins. Settings screens have a clearer, shorter layout. Update recovery also handles failed updater handoffs. Check the [full changelog](https://theisleminimap.com/changelog/) for release details and newer updates.
 
-<img src="assets/gateway-minimap.jpg" alt="TheIsleMinimap Windows app showing the Gateway map and a captured player position" width="575">
+<img src="https://theisleminimap.com/assets/app-1762/main-map.png" alt="The live compass, left-side zoom controls and right-side Find me on Gateway — Medium app size" width="574">
 
 ## Giveaway: five Squad Monthly bundles
 
@@ -64,9 +64,11 @@ Each player uses their own app and active Squad license. Connection interruption
 | --- | --- |
 | Gateway map layers | Choose useful references such as location names, landmarks, water, mud, patrol zones, migration zones and other resource layers. |
 | Position updates | Follow your movement live by default, or choose manual clipboard, Tab-triggered screen reading or automatic screen reading. |
-| Movement trail | Show the recent positions the app has captured. |
+| Movement trail | Follow your smooth live marker with a short local movement history. |
+| Compass & Find me | Use the live-mode compass; zoom to your own marker and toggle back to the full map. |
+| Marker controls | Choose Default, Larger or Largest, plus pulse size, speed and repeat. In live mode the pulse pauses while moving. |
 | Follow player and map grid | Keep your marker in view and use an optional grid for reference. |
-| Solo Settings | Choose your marker color and place up to three personal colored pins. |
+| Solo Settings | Choose your marker color and place up to five named personal colored pins. |
 | Private squads | Share live positions with up to three friends, choose names and colors, and use a shared destination pin. |
 | App appearance | Adjust size, opacity and mouse interaction to suit your setup. |
 | Quick Access | Choose shortcuts for the features you use most. |

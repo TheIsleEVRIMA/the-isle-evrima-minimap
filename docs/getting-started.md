@@ -21,7 +21,7 @@ The Download page includes illustrated explanations of Windows installation prom
 
 ## Follow Get started
 
-The first-run assistant helps you choose app size, opacity, mouse interaction, an Earplugs shortcut and a position-update method. You can reopen it from **Settings > Position Updates > Get started**.
+The first-run assistant helps you choose app size, opacity, mouse interaction, an Earplugs shortcut and a position-update method. You can reopen it from **Settings > Position Updates > Advanced options > Get started (or Continue setup)**.
 
 **Live position updates are recommended – fastest and selected by default.** Once setup is complete, move your dinosaur in-game and your marker moves live on the minimap. You do not need to press Tab or copy coordinates for live updates.
 
@@ -29,14 +29,18 @@ If The Isle is already running and the app asks you to reopen it, close the game
 
 You can change to clipboard updates, Tab-triggered reading or automatic screen reading at any time. The app starts reading-area setup when a screen-reading mode needs it. See [all four position-update methods](position-updates.md).
 
-<img src="../assets/live-setup.png" alt="First-time live position setup asking the player to close and reopen The Isle when needed" width="575">
+<img src="https://theisleminimap.com/assets/app-1762/setup-configure.png" alt="Get started configuring live updates — Medium app size" width="574">
 
 ## If an update cannot start
 
 Use the full installer download option in the update window, or download the latest installer from **Account Portal > Download**. Close the app and install over the existing installation **without uninstalling first**. Follow any Windows permission request if needed; a canceled permission request can be retried.
 
+## Find yourself on the map
+
+The new toolbar puts zoom on the left, your heading in the center and **Find me** on the right. Select Find me to focus your marker; select **Reset view** to return to the full map. The compass is enabled by default in live mode. Marker sizes and pulse controls are under **Settings > Map Settings**.
+
 ## Play alone or with friends
 
-Solo players can choose a marker color and enable up to three personal map pins in **Solo Settings**. Squad players can create or join a private squad in **Squad Settings** to share positions and a destination pin.
+Solo players can choose a marker color and enable up to five named personal map pins in **Solo Settings**. Squad players can create or join a private squad in **Squad Settings** to share positions and a destination pin.
 
 [Full installation tutorial](https://theisleminimap.com/tutorial/) · [Private support](https://theisleminimap.com/account/?action=tickets)

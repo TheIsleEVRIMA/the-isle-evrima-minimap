@@ -4,36 +4,51 @@
 
 ## Choose your view of Gateway
 
-Use **Settings > Map Layers Settings** to choose the references you want on the map. General layers include location names, landmarks, drinking water, sanctuaries, mud areas, migration zones, patrol zones, air currents, roads and trails, salt licks and caves. Additional groups cover animals, plants and earthworks.
+Use **Settings > Map Layers Settings** to choose location names, landmarks, drinking water, sanctuaries, mud, migration and patrol zones, air currents, roads, trails, salt licks and caves. Separate filters cover animals, plants and Earthworks.
 
-These layers are map references. They are not a live feed of every animal, resource or changing objective on your game server.
+These are map references, not live detection of animals, resources or objectives on your server.
 
-## Keep track of your captured positions
+## Live movement and navigation
 
-**Map Settings** contains movement trails, Follow player and the map grid. A trail connects recently captured positions; its detail depends on how often you update your coordinates.
+Live position updates are enabled by default for Solo and private squads. Once set up, just play: your marker follows your movement without pressing Tab or copying coordinates.
 
-**Live position updates** are the default: once set up, your marker follows your movement in-game without pressing Tab or copying coordinates. The same live movement can be shared in private squads.
+The top toolbar keeps **zoom on the left**, **heading in the center** and **Find me on the right**. Find me zooms to your own marker; press the same button, now **Reset view**, to return to the full map. It needs a valid position to focus.
 
-**Settings > Position Updates** contains all four update methods, Get started and Quick guide. Clipboard, Tab-triggered reading and automatic screen reading remain optional alternatives. Reading-area setup starts when a screen-reading mode needs it; **Set up again** is under Reading Mode.
+The **live compass** is on by default and is available only in live-update mode. Toggle **Show compass** in **Settings > Position Updates**.
 
-## Personal pins for Solo players
+<img src="https://theisleminimap.com/assets/app-1762/find-me.png" alt="Find me focused on an example player position with Reset view available — Medium app size" width="574">
 
-In **Settings > Solo Settings**, choose your marker color and optionally enable personal map pins. Right-click the map to place the next pin, up to three. Each has its own color. Right-click a pin to remove it, or use its controls in Solo Settings.
+## Your player marker and trail
 
-Turning personal pins off hides them and keeps their saved locations. They stay on your computer and are never shared with a squad.
+Open **Settings > Map Settings**:
 
-<img src="../assets/solo-pins.jpg" alt="Solo Settings showing three personal map pins with individual colors and removal controls" width="575">
+- **Your player marker:** Default, Larger or Largest. Default preserves the usual size.
+- **Marker pulse:** choose size, speed and repeat. In live mode it pauses while you move and resumes when you stop.
+- **Movement Trail:** keeps ten recent trail points and follows the smooth live marker. Its history is sampled rather than storing every rapid coordinate change.
+- **Follow player when out of view:** recenters when your marker leaves the visible map; it is not a permanent center lock.
+- **Map grid:** an optional navigation reference.
+
+The trail stays on your computer. An interruption cannot reconstruct movement the app did not receive.
+
+<img src="https://theisleminimap.com/assets/app-1762/map-settings.png" alt="Map Settings with three player-marker sizes and adjustable pulse — Medium app size" width="574">
+<img src="https://theisleminimap.com/assets/app-1762/map-settings-bottom.png" alt="Movement Trail, Follow Player and map-grid controls — Medium app size" width="574">
+
+## Five named personal pins for Solo
+
+In **Settings > Solo Settings**, choose your marker color and enable personal map pins. Right-click the map to place the next unused pin, up to **five**. Each has its own color.
+
+Select **Rename** for a pin and enter up to **15 characters**. Names are saved locally and can be changed as often as you want. An empty name uses the numbered fallback. Right-click a pin or use **Remove** to delete it.
+
+Turning pins off hides them while preserving saved locations and names. Personal pins remain on that computer; Squad uses a separate shared destination.
+
+<img src="https://theisleminimap.com/assets/app-1762/solo-settings-bottom.png" alt="Five Solo pin rows with local Rename and Remove controls — Medium app size" width="574">
 
 ## Make the app comfortable while gaming
 
-- Adjust app size and opacity.
-- Choose how mouse interaction works while gaming.
-- Select up to eight Quick Access shortcuts.
-- Configure Earplugs and its keyboard shortcut.
-- Use streaming privacy controls.
-- Check service status and app updates.
-- Enable local diagnostics when needed for troubleshooting.
+Choose Default, Medium or Mega size, opacity and mouse interaction in **App Settings**. Quick Access supports up to eight shortcuts. New installations and Restore defaults use this order: **Follow player, Map grid, Movement trail, Streaming privacy, Mouse interaction, Map layers settings, App settings**. Existing custom layouts are preserved.
 
-<img src="../assets/app-appearance.jpg" alt="App Settings with appearance and interaction options" width="575">
+Earplugs, Streaming Settings, Diagnostics and Service Status have dedicated controls. Diagnostics are optional and off by default.
 
-For online marker sharing and a shared destination, see [private squads](private-squads.md). The [website feature overview](https://theisleminimap.com/features/) provides further details.
+<img src="https://theisleminimap.com/assets/app-1762/app-settings.png" alt="App Settings with app size and opacity choices — Medium app size" width="574">
+
+For all four capture methods, see [position updates](position-updates.md). For sharing, see [private squads](private-squads.md).

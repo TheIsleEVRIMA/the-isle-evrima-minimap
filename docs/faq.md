@@ -34,6 +34,18 @@ Solo tools do not share positions online, but the app still requires an internet
 
 Cancel from **Account Portal > Billing**. Cancellation stops the next renewal; access continues through the current paid period. Lifetime plans do not renew.
 
+## Where are the compass and Find me?
+
+The compass is on by default in live-update mode. Use **Show compass** in Position Updates to hide it. The toolbar has zoom left, heading centered and **Find me** right. Find me focuses your own marker; **Reset view** returns to the full map.
+
+## Can I make my marker easier to see?
+
+Yes. **Settings > Map Settings** offers three marker sizes and adjustable pulse size, speed and repeat. The live-mode pulse pauses while you move and resumes when stationary.
+
+## Can I rename Solo pins?
+
+Solo supports **five personal pins**. Use **Rename** in Solo Settings, with up to **15 characters** per name and no rename limit. Names and locations stay on that PC.
+
 ## Where should I ask for help?
 
 Use [Discord](https://discord.gg/WfxM6aEuWw), the [tutorial](https://theisleminimap.com/tutorial/) or a [private account support ticket](https://theisleminimap.com/account/?action=tickets). Keep keys, private squad codes, passwords and payment information out of public posts.
