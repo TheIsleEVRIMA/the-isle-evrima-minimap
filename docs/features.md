@@ -37,7 +37,7 @@ The trail stays on your computer. An interruption cannot reconstruct movement th
 
 In **Settings > Solo Settings**, choose your marker color and enable personal map pins. Right-click the map to place the next unused pin, up to **five**. Each has its own color.
 
-Select **Rename** for a pin and enter up to **15 characters**. Names are saved locally and can be changed as often as you want. An empty name uses the numbered fallback. Right-click a pin or use **Remove** to delete it.
+Edit the pin’s name field using up to **15 characters**, then select **Rename** (or press Enter) to save. Names are saved locally and can be changed as often as you want. An empty name uses the numbered fallback. Right-click a pin or use **Remove** to delete it.
 
 Turning pins off hides them while preserving saved locations and names. Personal pins remain on that computer; Squad uses a separate shared destination.
 
