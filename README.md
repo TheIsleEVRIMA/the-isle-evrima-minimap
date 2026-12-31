@@ -104,7 +104,7 @@ Each license allows one active Windows installation at a time. Online activation
 ## Help and updates
 
 - [Frequently asked questions](docs/faq.md)
-- [Website support](https://theisleminimap.com/support/) and [private account tickets](https://theisleminimap.com/account/?action=tickets)
+- [Website support and private account tickets](https://theisleminimap.com/account/?action=tickets)
 - [Discord guides and support](https://discord.gg/WfxM6aEuWw)
 - [Changelog](https://theisleminimap.com/changelog/), [YouTube](https://www.youtube.com/@TheIsleMinimap) and [Follow on X](https://x.com/TheIsleMinimap)
 
